@@ -1,0 +1,7 @@
+services:
+  offercheck:
+    build: .
+    ports: ["8000:8000"]
+    volumes: ["offercheck-data:/app/data"]
+    environment: ["OFFERCHECK_DB=/app/data/offercheck.db"]
+volumes: {offercheck-data: {}}

@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OfferCheck AI — Is this job real?</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><main>
+<header><h1>🛡️ OfferCheck AI</h1><p>Paste a job / offer / recruiter message. We check red flags and show proof in simple English.</p>
+<p class="note">Rule-based check — not a guarantee. Always verify on the official company site. Never pay a fee to get a job.</p></header>
+<section class="card">
+<label for="text">Paste message, email and links here</label>
+<textarea id="text" rows="9" placeholder="Example: Congratulations! You are selected for Amazon work from home. Pay Rs 999 registration fee on UPI..."></textarea>
+<div class="row"><button id="go">Check this offer</button>
+<button class="ghost" data-sample="scam">Try scam sample</button>
+<button class="ghost" data-sample="legit">Try real sample</button></div>
+<p id="err" class="err"></p>
+</section>
+<section id="result" class="card hidden"></section>
+<section class="card"><h2>Past checks</h2><div id="history">No checks yet.</div></section>
+</main><script src="/static/app.js"></script></body></html>
