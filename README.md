@@ -4,6 +4,8 @@
 (text, email, links) and OfferCheck finds red flags, shows the proof in simple
 English, and gives a GREEN / YELLOW / RED verdict with safe next steps.
 
+![OfferCheck demo](demo/offercheck-demo.gif)
+
 Built for job seekers in India, where fake "work from home, pay registration
 fee on UPI" offers are everywhere.
 
